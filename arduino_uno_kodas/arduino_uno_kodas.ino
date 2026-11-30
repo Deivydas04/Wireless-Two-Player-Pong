@@ -19,7 +19,7 @@ const int WAVE_FRAMES = 9;
 const unsigned long PEER_TIMEOUT = 600;
 unsigned long lastPeerMessage = 0;
 
-LedControl matrix(3, 6, 5, 1);  // DIN, CLK, CS, matricų skaičius
+LedControl matrix(3, 6, 5, 1);  // DIN, CLK, CS, matrix numbers
 SoftwareSerial esp(10, 11);    // RX, TX
 
 int myPaddle = 3;
@@ -434,7 +434,6 @@ void loop() {
 
   bool redraw = peerConnected != wasConnected;
 
-  // Host siunčia būseną ir laukdamas, kad B galėtų vėl atsakyti.
   if (now - lastSend >= SEND_INTERVAL) {
     lastSend = now;
     sendState();
