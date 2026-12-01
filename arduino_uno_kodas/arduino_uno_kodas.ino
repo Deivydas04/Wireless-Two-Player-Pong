@@ -252,7 +252,7 @@ bool readMessage() {
   return true;
 }
 
-// Pasukimas 90° pagal laikrodžio rodyklę.
+ Pasukimas 90° pagal laikrodžio rodyklę.
 void drawPixel(int row, int col) {
   matrix.setLed(0, col, 7 - row, true);
 }
@@ -392,7 +392,6 @@ void loop() {
       lastPeerMessage = now;
 
       if (!wasConnected) {
-        // Grįžus ryšiui, duodame visą intervalą iki kito žingsnio.
         lastBallMove = now;
         scoreShownAt = now;
 
